@@ -14,6 +14,20 @@ A premium, responsive starter project for a university lost-and-found community.
 - Supabase SQL schema for profiles, items, images, claims, handovers, REP transactions, notifications and admin audit logs
 - Row-level security starter policies
 
+## Screenshots
+
+### Homepage
+![FOUNDRA Homepage](docs/screenshots/homepage.png)
+
+### Items Discovery
+![FOUNDRA Items](docs/screenshots/items.png)
+
+### Report an Item
+![FOUNDRA Report](docs/screenshots/report.png)
+
+### Dashboard
+![FOUNDRA Dashboard](docs/screenshots/dashboard.png)
+
 ## Requirements
 
 - Node.js 20.9+
@@ -109,3 +123,15 @@ The updated discovery page is designed around the owner searching for an item th
 The schema now includes richer item properties, private conversations, conversation members, messages, call-session metadata, collection-request notifications and participant-only archive access. The `get_member_public_profile` function returns only a safe profile summary to signed-in members of the same campus. Do not add phone numbers, student IDs or private email addresses to public item queries.
 
 The HTML preview contains interactive demo controls for filters, item detail, request/accept, chat, simulated call initiation and archive search. Those interactions are illustrative only. Real-time chat, voice calling, live notifications, authenticated request actions and end-to-end archive access controls must be connected and tested against Supabase before deployment.
+
+---
+
+## Developer
+
+**SHVXME**
+
+Project: FOUNDRA — Campus Lost & Found
+
+GitHub: https://github.com/SHVXME
+
+**Lost it. Find it. Return it.**
