@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import { MapPin, Clock3, ArrowUpRight } from 'lucide-react';
+export type Item = {id:string;name:string;category:string;location:string;date:string;status:'Lost'|'Found';emoji:string;description:string;color?:string;reporterName?:string;department?:string;role?:string};
+export default function ItemCard({item}:{item:Item}){return <Link href={`/items#${item.id}`} className="item-card"><div className={`item-art art-${item.category.toLowerCase().replaceAll(' ','-')}`}><span>{item.emoji}</span><span className={`status ${item.status.toLowerCase()}`}>{item.status}</span></div><div className="item-info"><div className="item-top"><span className="eyebrow">{item.category}</span><ArrowUpRight size={17}/></div><h3>{item.name}</h3><p>{item.description}</p><div className="item-meta"><span><MapPin size={13}/>{item.location}</span><span><Clock3 size={13}/>{item.date}</span></div></div></Link>}
