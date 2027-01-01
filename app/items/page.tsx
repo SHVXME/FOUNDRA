@@ -12,7 +12,7 @@ export default function ItemsPage(){
  const [time,setTime]=useState('Any time');
  const [advanced,setAdvanced]=useState(false);
  const filtered=useMemo(()=>demoItems.filter(i=>{
-  const text=`${i.name} ${i.location} ${i.description} ${i.color||''} ${i.brand||''}`.toLowerCase();
+  const text=`${i.name} ${i.location} ${i.description} ${i.color||''}`.toLowerCase();
   const matchesTime=time==='Any time'||(time==='Today'&&i.date.toLowerCase().includes('today'))||(time==='This week'&&!i.date.toLowerCase().includes('month'));
   return (status==='All'||i.status===status)&&(category==='All'||i.category===category)&&text.includes(query.toLowerCase())&&(!color||String(i.color||'').toLowerCase().includes(color.toLowerCase()))&&(!location||i.location.toLowerCase().includes(location.toLowerCase()))&&matchesTime;
  }),[query,status,category,color,location,time]);
